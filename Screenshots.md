@@ -11,5 +11,5 @@
 ![Color Scheme Screenshot](https://xjrga.github.io/colorscheme/images/export_palette.png)
 ***
 ### Snack Screenshot: Creating color palette
-![Color Scheme Screenshot](https://xjrga.github.io/colorscheme/images/colorscheme_pick_color.png)
+![Color Scheme Screenshot](https://xjrga.github.io/colorscheme/images/colorscheme_pick_color.gif)
 ***
