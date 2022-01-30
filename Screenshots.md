@@ -2,7 +2,7 @@
 ![Color Scheme Screenshot](https://xjrga.github.io/colorscheme/images/screenshot.png)
 ***
 ### Snack Screenshot: Import Palette
-![Color Scheme Screenshot](https://xjrga.github.io/colorscheme/images/import_palette.png)
+![Color Scheme Screenshot](https://xjrga.github.io/colorscheme/images/colorscheme_import_palette.gif)
 ***
 ### Snack Screenshot: Tinkerbell Palette
 ![Color Scheme Screenshot](https://xjrga.github.io/colorscheme/images/tinkerbell_palette.png)
