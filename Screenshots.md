@@ -1,6 +1,9 @@
 ### Snack Screenshot: Main Screen
 ![Color Scheme Screenshot](https://xjrga.github.io/colorscheme/images/screenshot.png)
 ***
+### Snack Screenshot: Hue Continuum
+![Color Scheme Screenshot](https://xjrga.github.io/colorscheme/images/colorscheme_hue_continuum.gif)
+***
 ### Snack Screenshot: Import Palette
 ![Color Scheme Screenshot](https://xjrga.github.io/colorscheme/images/colorscheme_import_palette.gif)
 ***
