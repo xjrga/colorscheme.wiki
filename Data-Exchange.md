@@ -1,1 +1,1 @@
-* [Palette](https://xjrga.github.io/colorscheme/examples/palette.xml)
+* [Palette](https://xjrga.github.io/colorscheme/palette/palette.xml)
